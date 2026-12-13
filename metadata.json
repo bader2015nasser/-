@@ -1,0 +1,6 @@
+{
+  "name": "تاجر لايت",
+  "description": "تطبيق إدارة المبيعات والمشتريات والمخزون وحسابات العملاء والموردين مع كشوفات PDF وملفات Excel والنسخ الاحتياطي عبر Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
